@@ -128,7 +128,7 @@ body{
 
 .hero{
     min-height:75vh;
-    background:url("./Image/background.png") center/cover;
+    background:url("background.png") center/cover;
     display:flex;
     justify-content:center;
     align-items:center;
